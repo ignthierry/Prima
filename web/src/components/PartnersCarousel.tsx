@@ -41,14 +41,14 @@ export default function PartnersCarousel() {
           {doubled.map((partner, i) => (
             <div
               key={i}
-              className="group bg-brand-bg hover:bg-white border border-brand-gray/10 hover:border-brand-orange/40 rounded-2xl px-8 sm:px-12 py-6 sm:py-8 flex items-center justify-center h-28 sm:h-32 transition-all duration-300 shrink-0"
+              className="group bg-brand-bg hover:bg-white border border-brand-gray/10 hover:border-brand-orange/40 rounded-2xl px-8 sm:px-12 flex items-center justify-center w-56 sm:w-64 h-28 sm:h-32 transition-all duration-300 shrink-0"
               title={partner.name}
             >
               {/* eslint-disable-next-line @next/next/no-img-element */}
               <img
                 src={partner.logo}
                 alt={partner.name}
-                className="max-h-16 sm:max-h-20 max-w-[160px] sm:max-w-[200px] object-contain opacity-70 grayscale group-hover:opacity-100 group-hover:grayscale-0 transition-all duration-300"
+                className="h-16 sm:h-20 w-full object-contain opacity-70 grayscale group-hover:opacity-100 group-hover:grayscale-0 transition-all duration-300"
               />
             </div>
           ))}

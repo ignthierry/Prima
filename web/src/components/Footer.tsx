@@ -5,7 +5,11 @@ export default function Footer() {
         <div className="grid grid-cols-1 md:grid-cols-4 gap-12 mb-12">
           {/* Brand Col */}
           <div className="col-span-1 md:col-span-1">
-            <div className="text-white font-bold text-2xl tracking-tight mb-4">PRIMAMAS</div>
+            <img
+              src="/images/logo-header.png"
+              alt="PT Primamas Segara Unggul"
+              className="h-10 w-auto object-contain mb-4"
+            />
             <p className="text-brand-gray text-sm leading-relaxed mb-6">
               Layanan logistik dan depo kontainer terintegrasi berstandar internasional, mendukung kelancaran rantai pasok Anda di Indonesia.
             </p>

@@ -23,7 +23,11 @@ export default function Header() {
       <nav className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex justify-between items-center h-16">
           <div className="flex-shrink-0 flex items-center">
-            <div className="text-white font-bold text-xl tracking-tight">PRIMAMAS</div>
+            <img
+              src="/images/logo-header.png"
+              alt="PT Primamas Segara Unggul"
+              className="h-10 sm:h-12 w-auto object-contain"
+            />
           </div>
           <div className="hidden md:flex items-center space-x-8">
             <a href="#" className="text-white hover:text-brand-orange transition-colors text-sm font-medium">Beranda</a>

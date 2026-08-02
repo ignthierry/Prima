@@ -15,11 +15,13 @@ export default function Footer() {
               internasional, mendukung kelancaran rantai pasok Anda di
               Indonesia.
             </p>
-            <div className="flex flex-wrap gap-2">
-              <span className="bg-white/5 px-2 py-1 rounded text-xs text-brand-gray font-semibold">ISO 9001</span>
-              <span className="bg-white/5 px-2 py-1 rounded text-xs text-brand-gray font-semibold">ISO 14001</span>
-              <span className="bg-white/5 px-2 py-1 rounded text-xs text-brand-gray font-semibold">ISO 45001</span>
-              <span className="bg-white/5 px-2 py-1 rounded text-xs text-brand-gray font-semibold">ISO 28000</span>
+            <div className="mb-2">
+              {/* eslint-disable-next-line @next/next/no-img-element */}
+              <img
+                src="/images/iso-2025.webp"
+                alt="Sertifikasi ISO 9001, 14001, 45001, 28000"
+                className="h-10 w-auto object-contain"
+              />
             </div>
           </div>
 

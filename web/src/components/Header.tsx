@@ -1,24 +1,6 @@
 export default function Header() {
   return (
     <header className="sticky top-0 z-50 w-full bg-brand-navy shadow-sm">
-      {/* Top Bar - Emergency & Info */}
-      <div className="bg-brand-gray/10 text-white border-b border-brand-orange/20 py-2">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex justify-between items-center text-xs sm:text-sm">
-          <div className="flex items-center space-x-4">
-            <span className="flex items-center">
-              <span className="w-2 h-2 rounded-full bg-status-success mr-2"></span>
-              Mon - Fri, 08:00 - 24:00
-            </span>
-            <span className="hidden sm:inline">|</span>
-            <span className="hidden sm:inline">Helpdesk TPP: +62 31 7484416</span>
-          </div>
-          <div className="flex items-center space-x-3">
-            <span className="bg-white/10 px-2 py-0.5 rounded text-[10px] sm:text-xs font-semibold tracking-wider">ISO 9001</span>
-            <span className="bg-white/10 px-2 py-0.5 rounded text-[10px] sm:text-xs font-semibold tracking-wider">ISO 28000</span>
-          </div>
-        </div>
-      </div>
-      
       {/* Main Nav */}
       <nav className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex justify-between items-center h-16">

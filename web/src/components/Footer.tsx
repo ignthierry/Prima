@@ -127,7 +127,7 @@ export default function Footer() {
           </p>
           <div className="flex items-center space-x-6">
             <a href="/login" className="text-brand-gray hover:text-white text-xs transition-colors">Login</a>
-            <a href="/#kontak" className="text-brand-gray hover:text-white text-xs transition-colors">Contact Us</a>
+            <a href="/contact" className="text-brand-gray hover:text-white text-xs transition-colors">Contact Us</a>
             <a href="/" className="text-brand-gray hover:text-white text-xs transition-colors">Site Map</a>
           </div>
         </div>

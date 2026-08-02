@@ -16,6 +16,7 @@ export default function Header() {
             <a href="/about" className="text-white/80 hover:text-white transition-colors text-sm font-medium">Tentang Kami</a>
             <a href="/services" className="text-white/80 hover:text-white transition-colors text-sm font-medium">Layanan</a>
             <a href="/services#facilities" className="text-white/80 hover:text-white transition-colors text-sm font-medium">Fasilitas</a>
+            <a href="/contact" className="text-white/80 hover:text-white transition-colors text-sm font-medium">Kontak</a>
           </div>
           <div className="flex items-center space-x-4">
             <a href="#" className="hidden md:inline-flex items-center justify-center px-4 py-2 border border-brand-orange text-brand-orange hover:bg-brand-orange hover:text-white transition-colors text-sm font-medium rounded-full">
